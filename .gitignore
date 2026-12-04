@@ -1,0 +1,32 @@
+# Byte-compiled / optimised / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Generated model artefacts (including the old dense matrix)
+models/similarity.pkl
+models/recommendations.pkl
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
